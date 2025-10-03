@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I'm BridgingKnowledge
 
-<!--
-**BridgingKnowledge/BridgingKnowledge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build competence bridges:  
+- Making complex requirements relatable  
+- Translating regulations into practice  
+- Enabling clear communication between experts
 
-Here are some ideas to get you started:
+## 🌍 Focus Areas
+- QA & Compliance in regulated environments
+- IT system validation & risk management
+- QMS setup and continuous improvement
+- Awareness & training (data security, AI use)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 My goal is to make complexity accessible and create value through knowledge, structure, and collaboration.
+
